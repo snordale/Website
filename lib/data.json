@@ -69,6 +69,16 @@
     },
     "projects": [
         {
+            "title": "Adaptive Security",
+            "description": "Built international phishing simulations, AI training generation, and white-labeled training experiences.",
+            "tags": [
+                "Security",
+                "AI",
+                "Training"
+            ],
+            "link": "https://adaptivesecurity.com"
+        },
+        {
             "title": "Fair Square",
             "description": "Build growth experiments, a custom CRM, Plaid for Medicare brokerages, call analysis platform, and AI voice agents.",
             "tags": [
